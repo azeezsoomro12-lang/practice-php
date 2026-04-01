@@ -1,0 +1,34 @@
+<?php
+echo "<center>";
+echo "<h1>";
+echo "basic salery:";
+echo $Basicsalary=$_POST["Basicsalary"];
+echo"<br>";
+echo "HomeAllowns:";
+echo $HomeAllowns=$_POST["HomeAllowns"];
+echo"<br>";
+echo "MadicalAllowns:";
+echo $MadicalAllowns=$_POST["MadicalAllowns"];
+echo"<br>";
+echo "Tax:";
+echo $Tax=$_POST["Tax"];
+echo"<br>";
+$a=($Basicsalary*$HomeAllowns)/100;
+$b=($Basicsalary*$MadicalAllowns)/100;
+$c=($Basicsalary*$Tax)/100;
+$d=($Basicsalary+$a+$b);
+$e=($d-$c);
+echo "Basic salary :".$Basicsalary;
+echo"<br>";
+echo "Home Allowns 10%:".$a;
+echo"<br>";
+echo "Madical Allowns 10%:".$b;
+echo"<br>";
+echo "Tex 10%:".$c;
+echo"<br>";
+echo "tolat salery:".$d;
+echo"<br>";
+echo "Tex Detaction:".$c;
+echo"<br>";
+echo "Your Total salary:".$e;
+?>

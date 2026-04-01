@@ -1,0 +1,10 @@
+<?php
+echo "<center>";
+echo "<h1>";
+echo "welcome to php";
+
+
+
+
+
+?>
